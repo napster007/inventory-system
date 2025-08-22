@@ -1,0 +1,15 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Update Product: {{ product.name }}{% endblock %}
+
+{% block body %}
+
+<div class="example-wrapper">
+    <h2>Update Product: {{ product.name }}</h2>
+
+    {{ include('item/_form.html.twig', {'form': form}) }}
+
+    <a href="{{ path('app_item_show', { id: product.id }) }}">Back to Product Details</a>
+
+</div>
+{% endblock %}

@@ -1,0 +1,38 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Product: {{ product.name }}{% endblock %}
+
+{% block body %}
+
+<div class="example-wrapper">
+    <h2>Product List:</h2>
+
+
+
+    <table>
+        <tbody>
+
+                <tr>
+                    <td>ID</td><td>{{ product.id }}</td>
+                </tr>
+                <tr>
+                    <td>Name</td><td>{{ product.name }}</td>
+                </tr>
+                <tr>
+                    <td>Unit</td><td>{{ product.unit }}</td>
+                </tr>
+                <tr>
+                    <td>Quantity</td><td>{{ product.piece }}</td>
+                </tr>
+                <tr>
+                    <td>Description</td><td>{{ product.description }}</td>
+                </tr>
+                <tr>
+                    <td><a href={{path('app_item_index')}}>Back to Item list</a></td>
+                    <td><a href="{{ path('app_item_edit', { id: product.id }) }}">Update</a></td>
+                </tr>
+        </tbody>
+    </table>
+
+</div>
+{% endblock %}
